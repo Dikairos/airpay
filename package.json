@@ -1,0 +1,12 @@
+{
+  "name": "airpay",
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "cd frontend && npm run build",
+    "heroku-postbuild": "npm --prefix frontend ci --include=dev --no-audit --no-fund && npm run build",
+    "start": "cd frontend && npm start"
+  }
+}
